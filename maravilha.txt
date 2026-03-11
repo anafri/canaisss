@@ -1,0 +1,16 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo=MyTime Movie Network - Brasil 
+
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
+#EXTINF:-1 tvg-logo=Minigolf Gran Canaria
+https://youtu.be/Ea48y09PuNc
+#EXTINF:-1 tvg-logo=Web Tv Cine Ao Vivo
+https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
+#EXTINF:-1 tvg-logo=AWTV Ao Vivo
+https://awtv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo=Sony One Cinema Ao Vivo
+https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/3000.m3u8
+#EXTINF:-1 tvg-logo=Darkflix
+https://cdn-tiva-video01-soultv-com-br.smartbit.co/darkflix/darkflix/chunklist_w2070218020.m3u8
+#EXTINF:-1 tvg-logo=Web Tv Clássicos do Cinema Ao Vivo
+https://live20.bozztv.com/giatvplayout7/giatv-208272/tracks-v1a1/mono.ts.m3u8
